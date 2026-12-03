@@ -308,14 +308,15 @@ Q.2 :- given number is palindrome or not
 #     print(heroes[idx])
 #     idx+=1
 
-result = 0
-n = 1
-last = 0
-while result <= 20:
-    result += n
-    last = n
-    n += 1
+# result = 0
+# n = 1
+# last = 0
+# while result <= 20:
+#     result += n
+#     last = n
+#     n += 1
     
-print(result)
-print(last)
-return calculate_sum()
+# print(result)
+# print(last)
+# return calculate_sum()
+

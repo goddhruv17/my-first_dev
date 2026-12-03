@@ -45,7 +45,7 @@ and indexing start from zero.
 # marks.append(90) 
 # print(marks)
 
-#2.  .extend()
+#2.  .extend()   ek purani list me nayi list ko add kr deta hai
 
 # marks  = [10,20,30,40,50]
 # marks.append(90)
@@ -169,3 +169,61 @@ Shallow copy
 #     l2.insert(len(l2),l[i])
 # print(l2)
 
+# arr = [10,5,20,8,15,20]
+# # # max = 0
+# lar = float("-inf")
+# sec_lar = float("-inf")
+# for i in arr:
+#     if i > lar:
+#         sec_lar = lar
+#         lar = i
+#     elif lar> i>sec_lar:
+#         i = sec_lar
+# print(sec_lar)
+
+#2. moves zeroes to the end of the list
+# arr = [1,3,1,0,10,0]
+#output = [1,3,1,0,10,0]
+
+# for i in range(len(arr)):
+#     if arr[i]== 0:
+#         a1 = arr.pop(i)
+#         arr.append(a1)
+# print(arr)  
+
+# ans = []
+# count = 0
+# for i in range(len(arr)):
+#     if arr[i] == 0:
+#         count += 1
+#     else:
+#         ans.append(arr[i])
+# for i in range(count):
+#     ans.append(0)
+
+# arr = [10,5,20,8,15,20]
+# lar = sec_lar = float("-inf")
+# for i in arr:
+#     if i > lar:
+#         sec_lar = lar
+#         lar = i
+#     elif lar> i>sec_lar:
+#         sec_lar = i
+# print(sec_lar)
+
+# nums = [22,14,23,54,67,89]
+# first = second = float("-inf")
+# for i in nums:
+#     if i>first:
+#         second = first
+#         first = i
+#     elif first>i > second:
+#         second = i 
+# print(second)
+
+nums = [0, 1, 0, 3, 12]
+for i in range (len(nums)):
+    if nums[i] == 0:
+        new = nums.pop(i)
+        nums.append(new)
+print(nums)

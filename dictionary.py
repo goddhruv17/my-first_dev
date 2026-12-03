@@ -159,3 +159,22 @@ keys:values
 #     d[i] = d[i] +5
 # print(d[i])
 
+# dic1 = {"a":10}
+# dic2 = {"a":10,"b":20}
+# dic1.update(dic2)
+# print(dic1)
+# for i in dic2:
+#     if i in dic1:
+#         dic2[i] += dic1[i]
+# print(dic2)
+
+nums = [12, 35, 1, 10, 34, 1]
+lar = 0
+sec_lar = 0
+n = len(nums)
+for i in nums:
+    if i>=lar:
+        lar = i
+    for j in range(2,n+1):
+        if 
+

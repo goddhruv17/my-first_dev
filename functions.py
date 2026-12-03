@@ -121,5 +121,14 @@ range
 
 
 
-
-
+# num = int(input("Enter the number:"))
+# while num >= 10:
+#     last = 0
+#     temp = num
+#     while temp != 0:
+#         digit = temp%10
+#         last = last + digit
+#         temp = temp//10
+    
+#     num = last
+# print(last)

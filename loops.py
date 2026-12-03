@@ -120,19 +120,40 @@
 # print(f"upper case letter: {upper}")
 # print(f"Lower case letters : {lower}")
 
-def persistence(n):
-    count= 0
-    while n >= 10:
-        last = 1
-        temp = n
-        while temp != 0:
-            digit = temp%10
-            last = last * digit
-            temp = temp//10
-        n = last
-        count += 1
-    return count
+# def persistence(n):
+#     count= 0
+#     while n >= 10:
+#         last = 1
+#         temp = n
+#         while temp != 0:
+#             digit = temp%10
+#             last = last * digit
+#             temp = temp//10
+#         n = last
+#         count += 1
+#     return count
 
-persistence(39)
+# persistence(39)
+
+
+# nums = [3,2,3,2,2,2,]
+# d = {}
+# for i in nums:
+#     d[i] += 1
 
     
+nums = [2,4,1,1,6,5]
+class Solution:
+    def findFinalValue(self, nums: list[int], original: int) -> int:
+
+        while True:
+            if_found = False
+            for num in nums:
+                if num == original:
+                    original = original*2
+                    if_found = True
+                    break
+            if if_found == False:
+                break
+        return original
+        
